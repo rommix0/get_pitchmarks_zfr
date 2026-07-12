@@ -1,0 +1,4 @@
+# main requirements for get_pitchmarks.py
+pysoundfile
+scipy
+numpy
